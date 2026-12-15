@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMERO | Maquinarias y Moldes para Pastas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#inicio"><img class="logo" src="image/logo2.jpeg" alt=""></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#historia">Historia</a>
+                <a href="#maquinarias">Maquinarias y Moldes</a>
+                <a href="#servicios">Trabajos y Servicios</a>
+                <a href="#contacto" class="btn-nav">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero / Portada -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge">Ingeniería Alimentaria de Precisión</span>
+            <h1>Maquinarias y Moldes de Bronce para la Industria de la Pasta</h1>
+            <p>Diseñamos y fabricamos equipamiento en acero inoxidable AISI 304 y matrices de extrusión de alto rendimiento para fábricas de pastas frescas y secas.</p>
+            <div class="hero-actions">
+                <a href="#maquinarias" class="btn btn-primary">Ver Equipamiento</a>
+                <a href="#contacto" class="btn btn-outline">Solicitar Presupuesto</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Historia -->
+    <section id="historia" class="section bg-white">
+        <div class="container history-grid">
+            <div class="history-text">
+                <h2 class="section-title">Nuestra Historia</h2>
+                <div class="accent-line"></div>
+                <p>Nuestro camino en la industria empezó mucho antes de tener nuestro propio nombre. Arrancamos como encargados de diferentes sectores en la planta de Cerrini, un lugar que fue nuestra gran escuela y donde aprendimos el oficio desde cero.</p>
+                <p>En 1992 volcamos todo ese saber en nuestro propio proyecto. Al principio nos dedicábamos exclusivamente a la fabricación de moldes de moño para máquinas Cerrini, pero con el paso del tiempo y el conocimiento ganado en el taller fuimos ampliando nuestro trabajo. Hoy fabricamos tanto moldes como maquinaria propia —moñeras, formadoras de hoja y empastadoras—, además de brindar servicio de reparación de moldes y reparación general de equipos de cualquier marca italiana e insumos esenciales para el día a día de la producción.</p>
+                <p>Más de tres décadas después, seguimos acompañando el crecimiento de cada fábrica con compromiso, oficio y atención personalizada.</p>
+                <!-- <div class="stats-row">
+                    <div class="stat-item">
+                        <strong>+30</strong>
+                        <span>Años de experiencia</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>100%</strong>
+                        <span>Acero Inox AISI 304</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>CNC</strong>
+                        <span>Mecanizado de precisión</span>
+                    </div>
+                </div> -->
+            </div>
+            <div class="history-image">
+                <img src="image/historia.jpeg" alt="Taller de ingeniería y mecanizado industrial">
+              <!--  <div class="img-caption">Planta de mecanizado y control de calidad industrial</div>-->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Maquinarias (Hover expandible + Mini galería) -->
+    <section id="maquinarias" class="section bg-light-gray">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Maquinarias y Moldes</h2>
+                <div class="accent-line center"></div>
+                <p class="section-subtitle">Pasá el cursor sobre cada equipo para desplegar sus especificaciones técnicas y explorar la galería de detalles.</p>
+            </div>
+
+            <div class="machines-grid">
+                <!-- Tarjeta 1 -->
+                <article class="machine-card">
+                    <div class="machine-img-wrapper">
+                        <img class="main-machine-img" src="image/maquina_1A.jpeg" alt="Prensa Extrusora Continua">
+                        <span class="machine-tag">FORMADORA DE HOJA SAMERO</span>
+                    </div>
+                    <div class="machine-header">
+                        <h3>Formadora de Hoja</h3>
+                        <span class="hover-hint">Ver detalles ▾</span>
+                    </div>
+                    <div class="machine-expandable">
+                      <div class="mini-gallery-label">Vistas adicionales y componentes:</div>
+                      <div class="mini-gallery">
+                          <img src="image/maquina_1A.jpeg" alt="Vista general extrusora" class="thumb active">
+                          <img src="image/maquina_1B.jpeg" alt="Vista general extrusora" class="thumb active">
+                          <img src="image/maquina_1C.jpeg" alt="Detalle cabezal de bronce" class="thumb">
+                      </div>
+                        <p class="machine-desc">Construida con cilindros lisos y acanalados bañados en cromo duro y montados sobre rodamientos. Cuenta con un cuerpo laminador de doble pared con cámara aislante que evita cualquier contacto entre la masa y los lubricantes de transmisión.</p>
+                        <p class="machine-desc"> Al unificar procesos, elimina la necesidad de sobadora, refinada, cuerpos calibradores y gramolas. Incluye variador de velocidad, dispositivos de parada de emergencia y diseño seguro que evita el acceso manual a piezas móviles, por lo que no requiere operarios con experiencia previa. ⁠Datos técnicos destacados:</p>
+                        <p class="machine-desc">Producción: hasta 1100 kg por hora. <br>
+                           Dimensiones de masa: 1000 mm de ancho × 6 mm de espesor. <br>
+                           Capacidad de batea: 120 kg. <br>
+                           Motor reductor: 18 HP.</p>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="machine-card">
+                    <div class="machine-img-wrapper">
+                        <img class="main-machine-img" src="image/maquina_2A.jpeg" alt="Raviolera Automática Doble Hoja">
+                        <span class="machine-tag">Impresora de Moños</span>
+                    </div>
+                    <div class="machine-header">
+                        <h3>Impresora Automática de Moños</h3>
+                        <span class="hover-hint">Ver detalles ▾</span>
+                    </div>
+                    <div class="machine-expandable">
+                      <div class="mini-gallery-label">Vistas adicionales y componentes:</div>
+                      <div class="mini-gallery">
+                          <img src="image/maquina_2A.jpeg" alt="Vista general raviolera" class="thumb active">
+                          <img src="image/maquina_2B.jpeg" alt="Vista general raviolera" class="thumb active">
+                          <img src="image/maquina_2C.jpeg" alt="Rodillos calibradores" class="thumb">
+                          <img src="image/maquina_2D.jpeg" alt="Molde intercambiable" class="thumb">
+                      </div>
+                        <p class="machine-desc">Equipada con doble juego de cilindros de acero de 600 mm de ancho y graduación centesimal, refina y calibra la masa al espesor exacto deseado a partir de láminas de 2 a 8 mm. </p>
+                        <p class="machine-desc">Capacidad ajustable según el espesor de la lámina y la versión del equipo desde 80–120 kg/h en su configuración estándar hasta 250 kg/h en el modelo con variadores de velocidad.</p>
+                        <p class="machine-desc">Incorpora 4 motorreductores con variadores de velocidad electrónicos y tablero independiente, permitiendo regular cada etapa según el molde utilizado para aprovechar al máximo la </p>
+                        <p class="machine-desc">Cuenta con cargador y deslizador automático de bastidores. El sobrante (frazo) es recogido por un juego de cilindros ranurados con peines y una cuchilla rotativa que lo troza en partes pequeñas para facilitar su reamasado inmediato.</p>
+                        <p class="machine-desc">Moldes construidos íntegramente en acero con machos de bronce, tratados con un baño especial antidesgaste y antioxidante que garantiza mayor higiene y resistencia</p>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="machine-card">
+                    <div class="machine-img-wrapper">
+                        <img class="main-machine-img" src="image/maquina_3A.jpeg" alt="Moldes y Trefilas en Bronce">
+                        <span class="machine-tag">Empastadora Automática</span>
+                    </div>
+                    <div class="machine-header">
+                        <h3>Empastadora Automática</h3>
+                        <span class="hover-hint">Ver detalles ▾</span>
+                    </div>
+                    <div class="machine-expandable">
+                      <div class="mini-gallery-label">Vistas adicionales y componentes:</div>
+                      <div class="mini-gallery">
+                          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80" alt="Trefila de bronce" class="thumb active">
+                          <img src="https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=800&q=80" alt="Inserto de teflón" class="thumb">
+                          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Mecanizado CNC" class="thumb">
+                      </div>
+                        <p class="machine-desc">Producción continua desde 100 hasta 1.500 kg/hora</p>
+                        <p class="machine-desc">Diseñada para preparar y dosificar masa de forma constante y precisa para alimentar formadoras de hoja, con estructura robusta e higiene industrial.</p>
+                        <p class="machine-desc">Características principales:</p>
+                        <p class="machine-desc">Doble batea mezcladora: Mezclado automático accionado por motorreductor para una masa homogénea y continua.</p>
+                        <p class="machine-desc">Dosificación regulable:</p>
+                        <p class="machine-desc">Dosificador de harina con variador de velocidad para ajustar el caudal según la producción requerida, más dosificador independiente para huevo en polvo o colorante.</p>
+                        <p class="machine-desc">Derivador de masa: Permite abastecer en simultáneo hasta dos formadoras de hoja.</p>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 4 -->
+                <article class="machine-card">
+                    <div class="machine-img-wrapper">
+                        <img class="main-machine-img" src="image/maquina_4A.jpeg" alt="Laminadora y Tallarinera Industrial">
+                        <span class="machine-tag">Nidera SAMERO</span>
+                    </div>
+                    <div class="machine-header">
+                        <h3>Nidera SAMERO</h3>
+                        <span class="hover-hint">Ver detalles ▾</span>
+                    </div>
+                    <div class="machine-expandable">
+                      <div class="mini-gallery-label">Vistas adicionales y componentes:</div>
+                      <div class="mini-gallery">
+                          <img src="image/maquina_4A.jpeg" alt="Laminadora industrial" class="thumb active">
+                          <img src="image/maquina_4B.jpeg" alt="Laminadora industrial" class="thumb active">
+                          <img src="image/maquina_4C.jpeg" alt="Cabezal de corte" class="thumb">
+                          <img src="image/maquina_4D.jpeg" alt="Transmisión blindada" class="thumb">
+                      </div>
+                        <p class="machine-desc">Calibra, corta y acomoda nidos de pasta en bastidores de 600 x 1.200 mm, con una producción aproximada de 250 kg/hora.</p>
+                        <p class="machine-desc">Calibrado: Cuerpo calibrador para dejar la masa en el espesor buscado.</p>
+                        <p class="machine-desc">Transmisión: Engranajes en baño de aceite.</p>
+                        <p class="machine-desc">Armado de nidos: Trabaja sobre bastidores de 600 x 1.200 mm con distribución de 12 líneas de 6, 7 u 8 nidos.</p>
+                        <p class="machine-desc">Regulación: Equipada con variador electrónico.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Trabajos y Servicios (Solo texto detallado) -->
+    <section id="servicios" class="section bg-white">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trabajos y Servicios</h2>
+                <div class="accent-line"></div>
+                <p class="section-subtitle">Soluciones integrales de ingeniería, mantenimiento y matricería para plantas alimenticias.</p>
+            </div>
+
+            <div class="services-list">
+                <div class="service-item">
+                    <h3>01. Fabricación de Maquinaria a Medida</h3>
+                    <p>Diseño, cálculo estructural y construcción de amasadoras, sobadoras, extrusoras, ravioleras, capeleteras, ñoqueras y pasteurizadores continuos adaptados al volumen productivo y layout de cada planta.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>02. Diseño y Mecanizado de Moldes y Trefilas</h3>
+                    <p>Desarrollo de matrices en bronce y teflón mediante centros de mecanizado CNC y electroerosión. Creación de formatos personalizados, logotipos en relieve sobre masa y adaptación de moldes para equipos nacionales e importados.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>03. Rectificado y Reacondicionamiento de Matrices</h3>
+                    <p>Servicio técnico especializado de rectificado de caras, reemplazo de insertos de PTFE desgastados, limpieza ultrasónica y calibración de pasajes para recuperar la velocidad de extrusión original.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>04. Automatización y Actualización de Tableros</h3>
+                    <p>Modernización eléctrica de maquinaria antigua mediante incorporación de variadores de frecuencia, PLC, pantallas táctiles HMI, sensores de seguridad sanitaria y cumplimiento de normativas vigentes.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>05. Mantenimiento Preventivo y Repuestos</h3>
+                    <p>Provisión inmediata de sinfines, camisas refrigeradas, cuchillas de corte, rodillos calibradores, bujes sanitarios y asistencia técnica en planta para minimizar paradas de producción.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>06. Asesoramiento en Procesos y Lay-out Industrial</h3>
+                    <p>Consultoría técnica para montaje de nuevas fábricas de pastas frescas, secas o congeladas, optimización de tiempos de secado, pasteurización y flujos de trabajo bromatológicos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="section bg-petrol text-white">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h2 class="section-title text-white">Contactanos</h2>
+                <div class="accent-line"></div>
+                <p>Consultanos por cotizaciones de maquinaria nueva, desarrollo de moldes especiales o servicio técnico en planta.</p>
+                
+                <ul class="contact-details">
+                    <li><strong>Planta Industrial:</strong> Parque Industrial Metalúrgico, Nave 14, Buenos Aires.</li>
+                    <li><strong>Teléfono / WhatsApp:</strong> +54 (11) 4555-8920</li>
+                    <li><strong>Correo Técnico:</strong> ingenieria@italmechpastas.com.ar</li>
+                    <li><strong>Horario de Atención:</strong> Lunes a Viernes de 8:00 a 17:30 hs.</li>
+                </ul>
+            </div>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre y Apellido / Empresa *</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ej: Pastas Don Juan S.A.">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required placeholder="contacto@empresa.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="telefono" required placeholder="+54 11 ...">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="asunto">Motivo de consulta</label>
+                    <select id="asunto" name="asunto">
+                        <option value="maquinaria">Cotización de Maquinaria</option>
+                        <option value="moldes">Fabricación / Reparación de Moldes</option>
+                        <option value="servicio">Servicio Técnico y Repuestos</option>
+                        <option value="otro">Asesoramiento Integral</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Detalle técnico o consulta *</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Indicá capacidad productiva buscada, formato de pasta o modelo de equipo..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Enviar Consulta Técnica</button>
+                <p id="formFeedback" class="form-feedback"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#inicio"><img class="logo" src="image/logo2.jpeg" alt=""></a>
+                <p>Ingeniería, maquinarias y matricería de precisión para la industria alimentaria.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#historia">Historia</a>
+                <a href="#maquinarias">Maquinarias</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="currentYear"></span> ITALMECH Ingeniería Alimentaria. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
